@@ -32,7 +32,7 @@ def ensure_models():
             daemon=True  # importante
         ).start()
 
-ensure_models()
+#ensure_models()
 
 # ===================
 # CONFIG
